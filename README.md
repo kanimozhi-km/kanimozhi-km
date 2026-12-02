@@ -13,5 +13,5 @@ Welcome to my portfolio, where I showcase my projects.
 🛠️ Tools
 - Database: Google BigQuery, MySQL 
 - Python: NumPy, Pandas, Scipy, EDA
-- Business Intelligence: Tableau, PowerBI, MS Excel
+- Business Intelligence: Tableau, MS Excel
 
