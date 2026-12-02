@@ -11,7 +11,7 @@ Currently, I am actively seeking opportunities in positions like Data Analyst, B
 Welcome to my portfolio, where I showcase my projects.
 
 🛠️ Tools
-Database: Google BigQuery, MySQL
-Python: NumPy, Pandas, Scipy, EDA
-Business Intelligence: Tableau, PowerBI, MS Excel
+- Database: Google BigQuery, MySQL 
+- Python: NumPy, Pandas, Scipy, EDA
+- Business Intelligence: Tableau, PowerBI, MS Excel
 
